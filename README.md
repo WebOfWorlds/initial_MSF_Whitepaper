@@ -1,10 +1,10 @@
-# initial Web of World Whitepaper
+# initial Web of World (WoW) Whitepaper
 
 => MSF 3D Web Interoperability WG result, 2026-Q1
 
 [Link to pdf version](https://webofworlds.github.io/initial_MSF_Whitepaper/gen/MSF-3DWebInterop_WoWWhitepaper.pdf)
 
-🌐 Web of Worlds (WoW) — Executive Summary
+🌐 Web of Worlds — Executive Summary
 
 An open, decentralized and efficient architecture for the metaverse built on web standards.
 
@@ -12,7 +12,7 @@ An open, decentralized and efficient architecture for the metaverse built on web
 
 📌 Overview
 
-The Web of Worlds (WoW) proposes a new model for the metaverse:
+The Web of Worlds proposes a new model for the metaverse:
 a network of interconnected 3D experiences, similar to how websites form today’s web.
 
 Instead of isolated platforms, WoW enables:
